@@ -13,4 +13,10 @@ public class InventoryTracker {
         System.out.println("Inventory Tracker Started");
     }
     
+    public static void checkStockLevel(String item, int quantity) {
+        System.out.println("Checking stock for: " + item);
+        System.out.println("Available quantity: " + quantity);
+    }
+    
+    
 }
