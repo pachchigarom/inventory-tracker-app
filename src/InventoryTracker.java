@@ -18,5 +18,13 @@ public class InventoryTracker {
         System.out.println("Available quantity: " + quantity);
     }
     
+    public static void alertLowStock(String item, int quantity) {
+        if (quantity < 5) {
+            System.out.println("Low stock alert for: " + item);
+        } else {
+            System.out.println("Stock level is sufficient for: " + item);
+        }
+    }
+    
     
 }
